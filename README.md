@@ -1,4 +1,6 @@
-# 📊 Panel Personal
+# Panel Personal
+
+**[Abrir la aplicación](https://andreszambranalinares-stack.github.io/GestorPersonal/)**
 
 Tu centro de mando diario: **finanzas, tareas, hábitos, calendario y clima** en una sola
 app. Mobile-first, instalable como PWA y **local-first** — tus datos viven en tu navegador
